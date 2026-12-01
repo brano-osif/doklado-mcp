@@ -1,6 +1,6 @@
 {
   "name": "doklado-mcp",
-  "version": "1.4.0",
+  "version": "1.4.2",
   "description": "Unofficial MCP server for Doklado invoicing and Slovak eFaktúra (Peppol)",
   "scripts": {
     "test": "node --env-file-if-exists=.env.test test.ts",
