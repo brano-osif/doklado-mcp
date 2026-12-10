@@ -43,4 +43,4 @@ CI must pass before a pull request can be merged. `main` only accepts changes th
 
 ## Releases
 
-Releases are made by the maintainer by pushing a `v*` tag. See the README.
+Merges to main release automatically, see the README. Do not change `version` in `package.json` or `manifest.json`.

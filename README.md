@@ -156,9 +156,11 @@ It only reads data and checks errors. It does not issue invoices or send email.
 
 ## Releasing
 
-1. Bump `version` in `package.json` and `manifest.json`.
-2. Commit, then tag and push: `git tag v1.4.0 && git push origin v1.4.0`.
-3. GitHub Actions type checks, builds `doklado-mcp.mcpb` and attaches it to a new release. It fails if the tag and the two versions differ.
+Every merge to main that changes `src`, `package.json`, `package-lock.json` or `manifest.json` releases the next patch version automatically: GitHub Actions bumps the latest `v*` tag, builds `doklado-mcp.mcpb` with that version and attaches it to a new release. Other merges do not release.
+
+The git tag is the only version. `package.json` and `manifest.json` keep `0.0.0`.
+
+For a minor or major version, tag main yourself: `git tag v1.5.0 && git push origin v1.5.0`. Later merges continue from it.
 
 ## Contributing
 
